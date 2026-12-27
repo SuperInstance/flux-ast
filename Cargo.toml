@@ -1,10 +1,11 @@
 [package]
 name = "flux-ast"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
-license = "MIT OR Apache-2.0"
-description = "Universal Constraint AST — single source of truth for constraint semantics across all representations"
-repository = "https://github.com/SuperInstance/JetsonClaw1-vessel"
+license = "MIT"
+description = "Typed constraint syntax tree with leaf-count, severity and distributedness queries; no evaluator or generator"
+repository = "https://github.com/SuperInstance/flux-ast"
+documentation = "https://docs.rs/flux-ast"
 keywords = ["ast", "constraint", "safety", "flux", "formal"]
 categories = ["compilers", "science"]
 authors = ["Forgemaster <forgemaster@cocapn.ai>"]

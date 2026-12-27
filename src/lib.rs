@@ -1,8 +1,13 @@
 //! flux-ast — Universal Constraint AST
 //!
-//! Single source of truth for constraint semantics. Every downstream representation
-//! (GUARD, FLUX-C, TLA+, Coq, SystemVerilog, Python) is GENERATED from this AST,
-//! never hand-written and then "translated."
+//! One typed tree definition for constraint semantics, shared by downstream
+//! representations. This crate ships the tree type and whole-tree queries
+//! only: no generators, evaluator, validator, or serialisation.
+
+/// Compiles the README example.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+pub struct ReadmeDoctests;
 
 use std::fmt;
 
@@ -158,7 +163,7 @@ pub struct BoundNode {
     pub severity: Severity,
 }
 
-/// Temporal rate-of-change constraint: |signal[t] - signal[t-w]| ≤ max_delta
+/// Temporal rate-of-change constraint: `|signal[t] - signal[t-w]| ≤ max_delta`
 #[derive(Debug, Clone, PartialEq)]
 pub struct DeltaNode {
     pub signal: SignalRef,
