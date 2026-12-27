@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! flux-ast — Universal Constraint AST
 //!
 //! One typed tree definition for constraint semantics, shared by downstream
